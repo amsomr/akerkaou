@@ -7,7 +7,7 @@ const cairo = Cairo({
   variable: "--font-cairo",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://akerkaou.org";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.akerkaou.org";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

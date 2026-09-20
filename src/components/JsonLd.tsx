@@ -7,9 +7,9 @@ export default function JsonLd() {
       "Association Akarkaou Pour Le Développement",
       "Association Akerkaou"
     ],
-    "url": "https://akerkaou.org",
-    "logo": "https://akerkaou.org/hero-bg.jpg",
-    "image": "https://akerkaou.org/hero-bg.jpg",
+    "url": "https://www.akerkaou.org",
+    "logo": "https://www.akerkaou.org/hero-bg.jpg",
+    "image": "https://www.akerkaou.org/hero-bg.jpg",
     "description": "منظمة مدنية تنموية غير ربحية تسعى للنهوض بدوار أقرقاو وفك العزلة وتأهيل البنية التحتية ودعم التكافل الإنساني بجماعة تامري، عمالة أكادير إداوتنان.",
     "address": {
       "@type": "PostalAddress",

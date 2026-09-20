@@ -15,8 +15,8 @@ export default function ArticleJsonLd({
   datePublished = "2026-01-01",
   dateModified = "2026-03-01",
 }: ArticleJsonLdProps) {
-  const fullUrl = url.startsWith("http") ? url : `https://akerkaou.org${url}`;
-  const fullImage = image.startsWith("http") ? image : `https://akerkaou.org${image}`;
+  const fullUrl = url.startsWith("http") ? url : `https://www.akerkaou.org${url}`;
+  const fullImage = image.startsWith("http") ? image : `https://www.akerkaou.org${image}`;
 
   const schema = {
     "@context": "https://schema.org",
@@ -31,15 +31,15 @@ export default function ArticleJsonLd({
     "author": {
       "@type": "Organization",
       "name": "جمعية أقرقاو للتنمية",
-      "url": "https://akerkaou.org"
+      "url": "https://www.akerkaou.org"
     },
     "publisher": {
       "@type": "Organization",
       "name": "جمعية أقرقاو للتنمية",
-      "url": "https://akerkaou.org",
+      "url": "https://www.akerkaou.org",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://akerkaou.org/hero-bg.jpg"
+        "url": "https://www.akerkaou.org/hero-bg.jpg"
       }
     },
     "mainEntityOfPage": {
@@ -56,13 +56,13 @@ export default function ArticleJsonLd({
         "@type": "ListItem",
         "position": 1,
         "name": "الرئيسية",
-        "item": "https://akerkaou.org"
+        "item": "https://www.akerkaou.org"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "مشاريع وأنشطة الجمعية",
-        "item": "https://akerkaou.org/#projects"
+        "item": "https://www.akerkaou.org/#projects"
       },
       {
         "@type": "ListItem",
