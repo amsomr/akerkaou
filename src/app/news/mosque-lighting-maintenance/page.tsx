@@ -2,10 +2,20 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Calendar, User, MapPin, CheckCircle2, Lightbulb, Heart, Sparkles } from "lucide-react";
 import ImageSlider from "@/components/ImageSlider";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 export const metadata = {
-  title: "إصلاح الإنارة العمومية وتزيين صومعة مسجد أقرقاو | جمعية أقرقاو للتنمية",
+  title: "إصلاح الإنارة العمومية وتزيين صومعة مسجد أقرقاو",
   description: "في إطار تتبع جودة خدمات الإنارة العمومية، تم إصلاح عدة مصابيح بأحياء أقرقاو وإضافة لمسة فنية لصومعة المسجد بشراكة مع جماعة تامري.",
+  alternates: {
+    canonical: "/news/mosque-lighting-maintenance",
+  },
+  openGraph: {
+    title: "إصلاح الإنارة العمومية وتزيين صومعة مسجد أقرقاو | جمعية أقرقاو للتنمية",
+    description: "في إطار تتبع جودة خدمات الإنارة العمومية، تم إصلاح عدة مصابيح بأحياء أقرقاو وإضافة لمسة فنية لصومعة المسجد بشراكة مع جماعة تامري.",
+    url: "/news/mosque-lighting-maintenance",
+    images: [{ url: "/images/mosque-lighting/mosque-minaret.jpg" }],
+  },
 };
 
 export default function MosqueLightingMaintenanceArticle() {
@@ -34,6 +44,13 @@ export default function MosqueLightingMaintenanceArticle() {
 
   return (
     <article className="py-20 sm:py-28 bg-background min-h-screen">
+      <ArticleJsonLd
+        title="إصلاح الإنارة العمومية وتزيين صومعة مسجد أقرقاو"
+        description="في إطار تتبع جودة خدمات الإنارة العمومية، تم إصلاح عدة مصابيح بأحياء أقرقاو وإضافة لمسة فنية لصومعة المسجد بشراكة مع جماعة تامري."
+        url="/news/mosque-lighting-maintenance"
+        image="/images/mosque-lighting/mosque-minaret.jpg"
+        datePublished="2026-03-01"
+      />
       <div className="container mx-auto px-4 max-w-4xl">
         
         {/* Back Link */}

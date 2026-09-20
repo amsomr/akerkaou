@@ -2,10 +2,20 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Calendar, User, MapPin, Truck, Sparkles, Heart } from "lucide-react";
 import ImageSlider from "@/components/ImageSlider";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 export const metadata = {
-  title: "تفريغ أحجار التبليط (البافي) لتهيئة طريق أوسيلات | جمعية أقرقاو للتنمية",
-  description: "استقبال وتفريغ ثلاث شاحنات من أحجار التبليط (البافي) أمام طريق أوسيلات بدوار أقرقاو في إطار مشاريع تأهيل البنية التحتية.",
+  title: "تفريغ أحجار التبليط (البافي) لتهيئة طريق أوسيلات",
+  description: "استقبال وتفريغ ثلاث شاحنات من أحجار التبليط (البافي) أمام طريق أوسيلات بدوار أقرقاو في إطار مشاريع تأهيل البنية التحتية وفك العزلة.",
+  alternates: {
+    canonical: "/news/road-paving-oussilat",
+  },
+  openGraph: {
+    title: "تفريغ أحجار التبليط (البافي) لتهيئة طريق أوسيلات | جمعية أقرقاو للتنمية",
+    description: "استقبال وتفريغ ثلاث شاحنات من أحجار التبليط (البافي) أمام طريق أوسيلات بدوار أقرقاو في إطار مشاريع تأهيل البنية التحتية.",
+    url: "/news/road-paving-oussilat",
+    images: [{ url: "/images/road-oussilat/img1.jpg" }],
+  },
 };
 
 export default function RoadPavingOussilatArticle() {
@@ -17,6 +27,13 @@ export default function RoadPavingOussilatArticle() {
 
   return (
     <article className="py-20 sm:py-28 bg-background min-h-screen">
+      <ArticleJsonLd
+        title="تفريغ أحجار التبليط (البافي) لتهيئة طريق أوسيلات"
+        description="استقبال وتفريغ ثلاث شاحنات من أحجار التبليط (البافي) أمام طريق أوسيلات بدوار أقرقاو في إطار مشاريع تأهيل البنية التحتية وفك العزلة."
+        url="/news/road-paving-oussilat"
+        image="/images/road-oussilat/img1.jpg"
+        datePublished="2026-03-01"
+      />
       <div className="container mx-auto px-4 max-w-4xl">
         
         {/* Back Link */}

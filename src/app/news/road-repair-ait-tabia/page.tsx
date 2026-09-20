@@ -1,10 +1,32 @@
 import Link from "next/link";
 import { ArrowRight, Calendar, User, MapPin } from "lucide-react";
 import ImageSlider from "@/components/ImageSlider";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
+
+export const metadata = {
+  title: "أشغال إصلاح وتبليط طريق آيت تابيا (إبشيشن)",
+  description: "انطلاق أشغال إصلاح وتبليط طريق آيت تابيا (إبشيشن) بدوار أقرقاو في إطار جهود جمعية أقرقاو للتنمية المتواصلة لفك العزلة وتأهيل البنية التحتية.",
+  alternates: {
+    canonical: "/news/road-repair-ait-tabia",
+  },
+  openGraph: {
+    title: "أشغال إصلاح وتبليط طريق آيت تابيا (إبشيشن) | جمعية أقرقاو للتنمية",
+    description: "انطلاق أشغال إصلاح وتبليط طريق آيت تابيا (إبشيشن) بدوار أقرقاو في إطار جهود جمعية أقرقاو للتنمية لفك العزلة.",
+    url: "/news/road-repair-ait-tabia",
+    images: [{ url: "https://firebasestorage.googleapis.com/v0/b/akerkaou.firebasestorage.app/o/images%2Froad-repair%2Fimg1_v2.jpg?alt=media&token=473d2153-d7a4-4573-8960-312ffa368833" }],
+  },
+};
 
 export default function RoadRepairArticle() {
   return (
     <article className="py-24 bg-white">
+      <ArticleJsonLd
+        title="انطلاق أشغال إصلاح وتبليط طريق آيت تابيا (إبشيشن)"
+        description="انطلاق أشغال إصلاح وتبليط طريق آيت تابيا (إبشيشن) بدوار أقرقاو في إطار جهود جمعية أقرقاو للتنمية المتواصلة لفك العزلة وتأهيل البنية التحتية."
+        url="/news/road-repair-ait-tabia"
+        image="https://firebasestorage.googleapis.com/v0/b/akerkaou.firebasestorage.app/o/images%2Froad-repair%2Fimg1_v2.jpg?alt=media&token=473d2153-d7a4-4573-8960-312ffa368833"
+        datePublished="2026-02-09"
+      />
       <div className="container mx-auto px-4 max-w-4xl">
         
         {/* Breadcrumb / Back Link */}

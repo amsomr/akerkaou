@@ -1,10 +1,32 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, User, MapPin } from "lucide-react";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
+
+export const metadata = {
+  title: "مبادرة قفة رمضان لدعم الأسر المعوزة بدوار أقرقاو",
+  description: "إطلاق مبادرة قفة رمضان الخيرية لترسيخ قيم التكافل والتضامن الاجتماعي مع الأسر المتعففة بدوار أقرقاو بجماعة تامري، وتوزيع المواد الغذائية الأساسية.",
+  alternates: {
+    canonical: "/news/ramadan-basket",
+  },
+  openGraph: {
+    title: "مبادرة قفة رمضان لدعم الأسر المعوزة بدوار أقرقاو | جمعية أقرقاو للتنمية",
+    description: "إطلاق مبادرة قفة رمضان الخيرية لترسيخ قيم التكافل والتضامن الاجتماعي مع الأسر المتعففة بدوار أقرقاو بجماعة تامري.",
+    url: "/news/ramadan-basket",
+    images: [{ url: "/images/projects/ramadan-basket-3.jpg" }],
+  },
+};
 
 export default function RamadanBasketArticle() {
   return (
     <article className="min-h-screen bg-background">
+      <ArticleJsonLd
+        title="جمعية أقرقاو للتنمية تطلق مبادرة قفة رمضان لدعم الأسر المعوزة"
+        description="إطلاق مبادرة قفة رمضان الخيرية لترسيخ قيم التكافل والتضامن الاجتماعي مع الأسر المتعففة بدوار أقرقاو بجماعة تامري، وتوزيع المواد الغذائية الأساسية."
+        url="/news/ramadan-basket"
+        image="/images/projects/ramadan-basket-3.jpg"
+        datePublished="2026-03-01"
+      />
         {/* Header */}
         <header className="bg-zinc-50 border-b border-zinc-100 pt-32 pb-16">
             <div className="container mx-auto px-4">

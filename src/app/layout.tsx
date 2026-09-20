@@ -7,9 +7,67 @@ const cairo = Cairo({
   variable: "--font-cairo",
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://akerkaou.org";
+
 export const metadata: Metadata = {
-  title: "جمعية أقرقاو للتنمية",
-  description: "يداً بيد من أجل أقرقاو",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "جمعية أقرقاو للتنمية | يداً بيد من أجل نهضة أقرقاو",
+    template: "%s | جمعية أقرقاو للتنمية",
+  },
+  description: "الموقع الرسمي لجمعية أقرقاو للتنمية بجماعة تامري، عمالة أكادير إداوتنان. مبادرات أهلية وتنموية لفك العزلة، تأهيل المسالك، والنهوض بقرية أقرقاو.",
+  keywords: [
+    "جمعية أقرقاو للتنمية",
+    "دوار أقرقاو",
+    "جماعة تامري",
+    "عمالة أكادير إداوتنان",
+    "جهة سوس ماسة",
+    "العمل الجمعوي",
+    "فك العزلة",
+    "مشاريع تنموية بالمغرب",
+    "قفة رمضان",
+    "النقل المدرسي تامري",
+    "إنارة أقرقاو"
+  ],
+  authors: [{ name: "جمعية أقرقاو للتنمية" }],
+  creator: "جمعية أقرقاو للتنمية",
+  publisher: "جمعية أقرقاو للتنمية",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "ar_MA",
+    url: siteUrl,
+    siteName: "جمعية أقرقاو للتنمية",
+    title: "جمعية أقرقاو للتنمية | يداً بيد من أجل نهضة أقرقاو",
+    description: "الموقع الرسمي لجمعية أقرقاو للتنمية بجماعة تامري، عمالة أكادير إداوتنان. مبادرات أهلية وتنموية لفك العزلة وتأهيل البنية التحتية.",
+    images: [
+      {
+        url: "/hero-bg.jpg",
+        width: 1200,
+        height: 630,
+        alt: "دوار أقرقاو - جماعة تامري",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "جمعية أقرقاو للتنمية",
+    description: "يداً بيد من أجل نهضة وتنمية أقرقاو - جماعة تامري",
+    images: ["/hero-bg.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 import Navbar from "@/components/Navbar";

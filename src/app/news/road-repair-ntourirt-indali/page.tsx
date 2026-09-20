@@ -1,10 +1,32 @@
 import Link from "next/link";
 import { ArrowRight, Calendar, User, MapPin } from "lucide-react";
 import ImageSlider from "@/components/ImageSlider";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
+
+export const metadata = {
+  title: "إصلاح وطريق نتوريرت إنضالي بدوار أقرقاو",
+  description: "إصلاح طريق نتوريرت إنضالي: ثمرة تعاون وجهود جماعية ومحسنين لفك العزلة وتسهيل تنقل الساكنة بدوار أقرقاو بجماعة تامري.",
+  alternates: {
+    canonical: "/news/road-repair-ntourirt-indali",
+  },
+  openGraph: {
+    title: "إصلاح وطريق نتوريرت إنضالي بدوار أقرقاو | جمعية أقرقاو للتنمية",
+    description: "إصلاح طريق نتوريرت إنضالي: ثمرة تعاون وجهود جماعية ومحسنين لفك العزلة وتسهيل تنقل الساكنة بدوار أقرقاو بجماعة تامري.",
+    url: "/news/road-repair-ntourirt-indali",
+    images: [{ url: "/images/news-ntourirt/featured.jpg" }],
+  },
+};
 
 export default function NtourirtIndaliRoadRepairArticle() {
   return (
     <article className="min-h-screen bg-background">
+      <ArticleJsonLd
+        title="إصلاح طريق نتوريرت إنضالي: ثمرة تعاون وجهود جماعية لخدمة دوار أقرقاو"
+        description="إصلاح طريق نتوريرت إنضالي: ثمرة تعاون وجهود جماعية ومحسنين لفك العزلة وتسهيل تنقل الساكنة بدوار أقرقاو بجماعة تامري."
+        url="/news/road-repair-ntourirt-indali"
+        image="/images/news-ntourirt/featured.jpg"
+        datePublished="2026-02-22"
+      />
         {/* Header */}
         <header className="bg-zinc-50 border-b border-zinc-100 pt-32 pb-16">
             <div className="container mx-auto px-4">

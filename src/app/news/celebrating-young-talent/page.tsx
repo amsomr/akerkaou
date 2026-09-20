@@ -1,10 +1,32 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Calendar, User, MapPin } from "lucide-react";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
+
+export const metadata = {
+  title: "مبادرة رياضية لدعم وتشجيع الطاقات الشابة بأقرقاو",
+  description: "جمعية أقرقاو للتنمية تحتفي بأبطال الدوار: مبادرة رياضية لتشجيع ومواكبة الطاقات الشابة وتوفير المستلزمات والألبسة الرياضية.",
+  alternates: {
+    canonical: "/news/celebrating-young-talent",
+  },
+  openGraph: {
+    title: "مبادرة رياضية لدعم وتشجيع الطاقات الشابة بأقرقاو | جمعية أقرقاو للتنمية",
+    description: "جمعية أقرقاو للتنمية تحتفي بأبطال الدوار: مبادرة رياضية لتشجيع ومواكبة الطاقات الشابة.",
+    url: "/news/celebrating-young-talent",
+    images: [{ url: "/images/projects/young-talent.jpg" }],
+  },
+};
 
 export default function SportsInitiativeArticle() {
   return (
     <article className="min-h-screen bg-background">
+      <ArticleJsonLd
+        title="جمعية أقرقاو للتنمية تحتفي بأبطال الدوار: مبادرة رياضية لدعم الطاقات الشابة"
+        description="جمعية أقرقاو للتنمية تحتفي بأبطال الدوار: مبادرة رياضية لتشجيع ومواكبة الطاقات الشابة وتوفير المستلزمات والألبسة الرياضية."
+        url="/news/celebrating-young-talent"
+        image="/images/projects/young-talent.jpg"
+        datePublished="2024-09-18"
+      />
         {/* Header */}
         <header className="bg-zinc-50 border-b border-zinc-100 pt-32 pb-16">
             <div className="container mx-auto px-4">

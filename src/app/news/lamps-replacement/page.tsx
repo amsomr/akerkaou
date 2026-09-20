@@ -1,10 +1,32 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, User, MapPin, Lightbulb } from "lucide-react";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
+
+export const metadata = {
+  title: "تحسين وتجديد الإنارة العمومية بمصابيح LED",
+  description: "استكمال مجهودات جمعية أقرقاو للتنمية في تحسين وتجديد شبكة الإنارة العمومية بنقاط LED اقتصادية حديثة بشراكة استراتيجية مع جماعة تامري.",
+  alternates: {
+    canonical: "/news/lamps-replacement",
+  },
+  openGraph: {
+    title: "تحسين وتجديد الإنارة العمومية بمصابيح LED | جمعية أقرقاو للتنمية",
+    description: "استكمال مجهودات جمعية أقرقاو للتنمية في تحسين وتجديد شبكة الإنارة العمومية بنقاط LED حديثة بشراكة مع جماعة تامري.",
+    url: "/news/lamps-replacement",
+    images: [{ url: "/images/lamps-replacement/img1.jpg" }],
+  },
+};
 
 export default function LampsReplacementArticle() {
   return (
     <article className="min-h-screen bg-background">
+      <ArticleJsonLd
+        title="استكمال مجهودات جمعية أقرقاو للتنمية في تحسين الإنارة العمومية بالمنطقة"
+        description="استكمال مجهودات جمعية أقرقاو للتنمية في تحسين وتجديد شبكة الإنارة العمومية بنقاط LED حديثة بشراكة استراتيجية مع جماعة تامري."
+        url="/news/lamps-replacement"
+        image="/images/lamps-replacement/img1.jpg"
+        datePublished="2026-03-01"
+      />
         {/* Header */}
         <header className="bg-zinc-50 border-b border-zinc-100 pt-32 pb-16">
             <div className="container mx-auto px-4">

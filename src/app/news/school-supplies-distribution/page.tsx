@@ -1,15 +1,32 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Calendar, User, MapPin, GraduationCap, Bus, Heart, Sparkles, CheckCircle2 } from "lucide-react";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 export const metadata = {
-  title: "توزيع المستلزمات المدرسية ومناقشة ملف النقل المدرسي | جمعية أقرقاو للتنمية",
+  title: "توزيع المستلزمات المدرسية ومناقشة ملف النقل المدرسي",
   description: "توزيع المستلزمات والمحافظ المدرسية لفائدة تلاميذ دوار أقرقاو بمسجد الدوار، وتدارس سبل توفير النقل المدرسي لأسلاك الإعدادي والتأهيلي بتنسيق مع جماعة التامري.",
+  alternates: {
+    canonical: "/news/school-supplies-distribution",
+  },
+  openGraph: {
+    title: "توزيع المستلزمات المدرسية ومناقشة ملف النقل المدرسي | جمعية أقرقاو للتنمية",
+    description: "توزيع المستلزمات والمحافظ المدرسية لفائدة تلاميذ دوار أقرقاو بمسجد الدوار، وتدارس سبل توفير النقل المدرسي لأسلاك الإعدادي والتأهيلي بتنسيق مع جماعة التامري.",
+    url: "/news/school-supplies-distribution",
+    images: [{ url: "/images/school-supplies/distribution.jpg" }],
+  },
 };
 
 export default function SchoolSuppliesDistributionArticle() {
   return (
     <article className="py-20 sm:py-28 bg-background min-h-screen">
+      <ArticleJsonLd
+        title="توزيع المستلزمات المدرسية ومناقشة ملف النقل المدرسي"
+        description="توزيع المستلزمات والمحافظ المدرسية لفائدة تلاميذ دوار أقرقاو بمسجد الدوار، وتدارس سبل توفير النقل المدرسي لأسلاك الإعدادي والتأهيلي بتنسيق مع جماعة التامري."
+        url="/news/school-supplies-distribution"
+        image="/images/school-supplies/distribution.jpg"
+        datePublished="2026-09-01"
+      />
       <div className="container mx-auto px-4 max-w-4xl">
         
         {/* Back Link */}
