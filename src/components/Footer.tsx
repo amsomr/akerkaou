@@ -160,7 +160,24 @@ export default function Footer() {
               &copy; {new Date().getFullYear()} جمعية أقرقاو للتنمية. جميع الحقوق محفوظة.
             </p>
             
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center gap-4">
+              <a
+                href="https://trustedinmorocco.com/companies/association-akerkaou"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex shrink-0 transition-opacity hover:opacity-90"
+                aria-label="Association Akerkaou sur Trusted in Morocco"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="https://trustedinmorocco.com/api/badge/association-akerkaou?style=minimal"
+                  alt="Trusted in Morocco — Association Akerkaou"
+                  width={180}
+                  height={40}
+                  loading="lazy"
+                  className="h-9 w-auto rounded"
+                />
+              </a>
               <Link 
                 href="https://web.facebook.com/p/%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A3%D9%82%D8%B1%D9%82%D8%A7%D9%88-%D9%84%D9%84%D8%AA%D9%86%D9%8A%D8%A9-100081871149550" 
                 target="_blank" 
