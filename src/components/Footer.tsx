@@ -170,7 +170,7 @@ export default function Footer() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://trustedinmorocco.com/api/badge/association-akerkaou?style=minimal"
+                  src="https://trustedinmorocco.com/api/badge/association-akerkaou?style=minimal&bg=0F172A&border=1E293B&text=FFFFFF&accent=10B981"
                   alt="Trusted in Morocco — Association Akerkaou"
                   width={180}
                   height={40}
